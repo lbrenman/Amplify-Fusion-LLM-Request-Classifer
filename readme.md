@@ -1,4 +1,4 @@
-# Amplify Fusion AI LLM Classifer
+# Amplify Fusion LLM Request Classifer
 
 An Amplify Fusion LLM Request Classifer that can be used in an LLM Orchestration/Router applications. It uses a hybrid approach to classifying user prompts in order to route them to the most suitable LLM model. Combines fast keyword-based heuristics with an LLM-powered fallback classifier for ambiguous requests. The keyword-based heuristics is provided as a Java Service and the entire classifier is delivered as a Service that encapsulates the LLM-powered fallback classifier.
 
