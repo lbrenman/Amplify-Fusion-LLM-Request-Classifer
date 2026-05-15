@@ -139,8 +139,3 @@ These cases are exactly why the hybrid approach exists. Most of them have `low` 
 ## Test Data
 
 A test suite of 69 prompts is provided in `test_data.json`, covering all 7 categories across all confidence levels. The last 12 entries include a `groq_override` field showing where the Groq classifier would return a different (typically more accurate) result than the heuristic, along with explanatory notes.
-
-Examples where the LLM is used and determines a different category that the Keyword Heuristics
-
-* Compare React vs Vue vs Angular for enterprise applications
-* Translate this Python error message into plain English
